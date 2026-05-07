@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Compass | Επαγγελματικός Προσανατολισμός για Μαθητές</title>
+  <style>
+    :root{
+      --bg:#f4f7fb;--card:#ffffff;--ink:#172033;--muted:#64748b;--line:#dbe4f0;--pri:#4156d9;--pri2:#6d5dfc;--ok:#0f9f6e;--warn:#d97706;--bad:#dc2626;--soft:#eef2ff;--shadow:0 18px 45px rgba(15,23,42,.10);--r:22px;
+    }
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at 20% -10%,#e0e7ff 0,#f4f7fb 35%,#f8fafc 100%);color:var(--ink);line-height:1.55}button,input,select,textarea{font:inherit}.wrap{max-width:1180px;margin:auto;padding:26px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:stretch;margin-bottom:20px}.panel{background:rgba(255,255,255,.86);border:1px solid rgba(219,228,240,.9);box-shadow:var(--shadow);border-radius:var(--r);padding:24px}.hero h1{font-size:clamp(30px,5vw,56px);line-height:1.02;margin:0 0 12px}.badge{display:inline-flex;gap:8px;align-items:center;background:var(--soft);color:#303f9f;border-radius:999px;padding:8px 12px;font-weight:700;font-size:14px;margin-bottom:14px}.muted{color:var(--muted)}.grid{display:grid;gap:16px}.grid.cols2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.cols3{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}.metric{display:flex;align-items:center;gap:12px}.icon{width:44px;height:44px;border-radius:15px;background:linear-gradient(135deg,var(--pri),var(--pri2));display:grid;place-items:center;color:white;font-weight:900}.btn{border:0;background:var(--pri);color:#fff;border-radius:14px;padding:12px 18px;font-weight:800;cursor:pointer;box-shadow:0 10px 20px rgba(65,86,217,.22)}.btn:hover{filter:brightness(.96)}.btn.secondary{background:#e2e8f0;color:#1e293b;box-shadow:none}.btn.ghost{background:transparent;color:var(--pri);border:1px solid #c7d2fe;box-shadow:none}.btn.ok{background:var(--ok)}.btn.warn{background:var(--warn)}.topbar{position:sticky;top:0;z-index:10;background:rgba(244,247,251,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:18px}.topbar .wrap{padding-top:0;padding-bottom:0;display:flex;align-items:center;gap:14px}.progress{height:12px;background:#e2e8f0;border-radius:999px;overflow:hidden;flex:1}.progress>span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pri),var(--ok));transition:.3s}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.tab{padding:10px 13px;border:1px solid var(--line);border-radius:999px;background:white;color:#334155;font-weight:700;cursor:pointer}.tab.active{background:var(--pri);color:white;border-color:var(--pri)}.section{display:none}.section.active{display:block}.question{padding:18px;border:1px solid var(--line);border-radius:18px;background:white;margin:12px 0}.qhead{display:flex;gap:10px;justify-content:space-between;align-items:flex-start}.qnum{min-width:34px;height:34px;border-radius:12px;background:#eef2ff;color:#3730a3;display:grid;place-items:center;font-weight:900}.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px}.scale label{border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center;cursor:pointer;background:#f8fafc;font-size:13px}.scale input{display:none}.scale label:has(input:checked){background:#e0e7ff;border-color:#818cf8;color:#312e81;font-weight:900}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid var(--line);border-radius:999px;padding:8px 10px;background:#f8fafc;font-size:13px}.notice{border-left:5px solid var(--pri);background:#eef2ff;border-radius:15px;padding:14px;margin:14px 0}.resultHero{display:grid;grid-template-columns:1fr 1fr;gap:18px}.career{border:1px solid var(--line);border-radius:20px;padding:18px;background:white}.scorebar{height:10px;background:#e2e8f0;border-radius:999px;overflow:hidden}.scorebar span{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--ok))}.pill{display:inline-block;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 9px;font-size:12px;font-weight:800;margin:3px}.table{width:100%;border-collapse:collapse}.table th,.table td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.table th{background:#f8fafc}.radarWrap{min-height:320px;display:grid;place-items:center}canvas{max-width:100%}.footerBtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.small{font-size:13px}.danger{color:var(--bad)}details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin:10px 0}summary{cursor:pointer;font-weight:900}.hidden{display:none!important}@media(max-width:860px){.hero,.resultHero,.grid.cols2,.grid.cols3{grid-template-columns:1fr}.scale{grid-template-columns:1fr}.topbar .wrap{flex-wrap:wrap}.progress{min-width:100%}}
+    @media print{.topbar,.noPrint,.tabs,.footerBtns{display:none!important}body{background:white}.panel,.card,.career{box-shadow:none}.section{display:block!important}.wrap{max-width:100%;padding:0}.question{break-inside:avoid}.hero{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="topbar noPrint">
+    <div class="wrap">
+      <strong>Career Compass</strong>
+      <div class="progress" aria-label="Πρόοδος"><span id="progressBar"></span></div>
+      <span id="progressText" class="small muted">0%</span>
+      <button class="btn secondary" onclick="saveAnswers()">Αποθήκευση</button>
+      <button class="btn ghost" onclick="resetAll()">Επαναφορά</button>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section id="intro" class="section active">
+      <div class="hero">
+        <div class="panel">
+          <span class="badge">🧭 Εφαρμογή επαγγελματικού προσανατολισμού 14–16+</span>
+          <h1>Βρες επαγγελματικές κατευθύνσεις που ταιριάζουν στο προφίλ σου</h1>
+          <p class="muted">Απάντησε σε ένα αναλυτικό ερωτηματολόγιο βασισμένο σε RIASEC/Holland, IKIGAI, SWOT, χάρτη αυτογνωσίας, συνθήκες εργασίας, δεξιότητες, αξίες, σπουδές και μικρά πειράματα διερεύνησης.</p>
+          <div class="notice"><strong>Σημαντικό:</strong> Το αποτέλεσμα δεν είναι «τελική διάγνωση». Είναι τεκμηριωμένη υπόθεση για συζήτηση με καθηγητή/σύμβουλο, γονείς και επαγγελματίες. Η σωστή επιλογή αναθεωρείται με πληροφορίες, εμπειρίες και δράση.</div>
+          <div class="footerBtns">
+            <button class="btn" onclick="goSection('profile')">Ξεκίνα την αξιολόγηση</button>
+            <button class="btn secondary" onclick="loadAnswers()">Φόρτωση αποθηκευμένων απαντήσεων</button>
+          </div>
+        </div>
+        <div class="panel grid">
+          <div class="metric"><div class="icon">1</div><div><strong>Αυτογνωσία</strong><br><span class="muted">ενδιαφέροντα, αξίες, δεξιότητες, ενέργεια/κόπωση</span></div></div>
+          <div class="metric"><div class="icon">2</div><div><strong>Απόφαση με στοιχεία</strong><br><span class="muted">κριτήρια, βάρη, συνθήκες, σπουδές, αγορά εργασίας</span></div></div>
+          <div class="metric"><div class="icon">3</div><div><strong>Πρόταση επαγγελμάτων</strong><br><span class="muted">κορυφαίες επιλογές, λόγοι, πιθανοί κίνδυνοι, επόμενα βήματα</span></div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Πώς λειτουργεί</h2>
+        <div class="grid cols3">
+          <div class="card"><strong>Πολλές ερωτήσεις</strong><p class="muted">Πάνω από 90 δηλώσεις και πεδία προβληματισμού. Οι απαντήσεις δίνονται κυρίως σε κλίμακα 1–5.</p></div>
+          <div class="card"><strong>Συνδυαστική βαθμολόγηση</strong><p class="muted">Δεν μετρά μόνο «τι σου αρέσει», αλλά και δεξιότητες, αξίες, εργασιακό περιβάλλον, σπουδές και προτιμώμενο τρόπο ζωής.</p></div>
+          <div class="card"><strong>Πλάνο δράσης</strong><p class="muted">Στο τέλος παίρνεις προσωπικό report με 3 επαγγελματικές κατευθύνσεις, ερωτήσεις έρευνας, mini experiments και ιδέες για portfolio/CV.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="section">
+      <div class="panel">
+        <h2>Βασικά στοιχεία μαθητή</h2>
+        <p class="muted">Τα στοιχεία μένουν στον browser σου. Δεν αποστέλλονται πουθενά.</p>
+        <div class="grid cols2">
+          <label>Όνομα ή ψευδώνυμο<br><input id="studentName" class="card" style="width:100%" placeholder="π.χ. Μαρία" /></label>
+          <label>Ηλικία<br><input id="studentAge" type="number" min="10" max="25" class="card" style="width:100%" placeholder="π.χ. 15" /></label>
+          <label>Τάξη/σχολείο<br><input id="studentClass" class="card" style="width:100%" placeholder="π.χ. Γ' Γυμνασίου" /></label>
+          <label>Μαθήματα που σου αρέσουν περισσότερο<br><input id="favSubjects" class="card" style="width:100%" placeholder="π.χ. Βιολογία, Πληροφορική, Ιστορία" /></label>
+        </div>
+        <div class="footerBtns"><button class="btn" onclick="goSection('questions')">Συνέχεια στις ερωτήσεις</button></div>
+      </div>
+    </section>
+
+    <section id="questions" class="section">
+      <div class="panel noPrint">
+        <h2>Ερωτηματολόγιο</h2>
+        <p class="muted">1 = καθόλου / δεν με εκφράζει, 5 = πάρα πολύ / με εκφράζει απόλυτα. Μην απαντάς με βάση το «κύρος» ενός επαγγέλματος· απάντησε με βάση το πώς πραγματικά λειτουργείς.</p>
+        <div class="tabs" id="tabs"></div>
+      </div>
+      <div id="questionSections"></div>
+      <div class="panel noPrint">
+        <div class="footerBtns">
+          <button class="btn" onclick="calculateResults()">Υπολόγισε αποτέλεσμα</button>
+          <button class="btn secondary" onclick="saveAnswers()">Αποθήκευση απαντήσεων</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div class="panel">
+        <h2 id="resultTitle">Τα αποτελέσματά σου</h2>
+        <p class="muted" id="resultSubtitle"></p>
+        <div class="resultHero">
+          <div class="card radarWrap"><canvas id="riasecChart" width="520" height="360" aria-label="Γράφημα RIASEC"></canvas></div>
+          <div class="card" id="summaryBox"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Προτεινόμενες επαγγελματικές κατευθύνσεις</h2>
+        <div id="careerResults" class="grid"></div>
+      </div>
+      <div class="panel">
+        <h2>Προσωπικός χάρτης αυτογνωσίας</h2>
+        <div id="selfMap"></div>
+      </div>
+      <div class="panel">
+        <h2>Decision Matrix: σύγκρινε 3 επιλογές με κριτήρια</h2>
+        <p class="muted">Συμπλήρωσε 3 επιλογές που σου αρέσουν. Η εφαρμογή προτείνει βάρη με βάση τις απαντήσεις σου, αλλά μπορείς να τα αλλάξεις.</p>
+        <div id="matrixBox"></div>
+      </div>
+      <div class="panel">
+        <h2>Πλάνο 4 εβδομάδων</h2>
+        <div id="actionPlan"></div>
+      </div>
+      <div class="panel">
+        <h2>Ερωτήσεις για ενημερωτική συνέντευξη</h2>
+        <ul id="interviewQs"></ul>
+      </div>
+      <div class="panel small muted">
+        <strong>Μεθοδολογική σημείωση:</strong> Η εφαρμογή συνδυάζει τις τεχνικές της παρουσίασης: RIASEC/Holland, IKIGAI, SWOT, χάρτη αυτογνωσίας, decision matrix, informational interview, job shadowing/μικρά πειράματα, portfolio και CV. Για αξιόπιστο αποτέλεσμα χρειάζεται ειλικρίνεια, συζήτηση και επανάληψη μετά από νέα εμπειρία.
+      </div>
+      <div class="footerBtns noPrint">
+        <button class="btn" onclick="window.print()">Εκτύπωση / αποθήκευση PDF</button>
+        <button class="btn secondary" onclick="goSection('questions')">Διόρθωση απαντήσεων</button>
+        <button class="btn ghost" onclick="downloadReport()">Λήψη σύντομης αναφοράς .txt</button>
+      </div>
+    </section>
+  </main>
+
+<script>
+const groups = [
+  {id:'riasec', title:'RIASEC / Ενδιαφέροντα', intro:'Τι δραστηριότητες σε ελκύουν;'},
+  {id:'skills', title:'Δεξιότητες & δυναμικό', intro:'Πού έχεις ή μπορείς να αναπτύξεις ικανότητες;'},
+  {id:'values', title:'Αξίες & νόημα', intro:'Τι είναι σημαντικό για σένα στη ζωή και στη δουλειά;'},
+  {id:'environment', title:'Προσωπικότητα & περιβάλλον', intro:'Σε ποιες συνθήκες λειτουργείς καλύτερα;'},
+  {id:'study', title:'Σπουδές & προσπάθεια', intro:'Τι είδους μάθηση είσαι διατεθειμένος/η να κάνεις;'},
+  {id:'reflection', title:'Αναστοχασμός', intro:'Σύνδεση με τις δραστηριότητες της παρουσίασης.'}
+];
+const RIASEC = {
+  R:{name:'Realistic / Πρακτικός-Τεχνικός', desc:'Προτιμάς πρακτική δράση, εργαλεία, μηχανές, κατασκευές, φύση, χειροπιαστά αποτελέσματα.'},
+  I:{name:'Investigative / Ερευνητικός', desc:'Σε ενδιαφέρει η ανάλυση, η επιστήμη, τα δεδομένα, η επίλυση σύνθετων προβλημάτων.'},
+  A:{name:'Artistic / Καλλιτεχνικός-Δημιουργικός', desc:'Σε ελκύει η έκφραση, το σχέδιο, η γλώσσα, η μουσική, η εικόνα, οι πρωτότυπες ιδέες.'},
+  S:{name:'Social / Κοινωνικός-Υποστηρικτικός', desc:'Θέλεις να βοηθάς, να διδάσκεις, να φροντίζεις, να ακούς και να συνεργάζεσαι.'},
+  E:{name:'Enterprising / Επιχειρηματικός-Ηγετικός', desc:'Σε ελκύει η πρωτοβουλία, η οργάνωση ανθρώπων, η πειθώ, οι στόχοι, η επιχειρηματικότητα.'},
+  C:{name:'Conventional / Οργανωτικός-Συστηματικός', desc:'Σου ταιριάζει η τάξη, η ακρίβεια, τα δεδομένα, οι διαδικασίες, η αξιοπιστία.'}
+};
+const questions = [
+  // RIASEC 60
+  ['riasec','R','Μου αρέσει να φτιάχνω, επισκευάζω ή συναρμολογώ πράγματα.'],['riasec','R','Θα ήθελα να εργάζομαι με εργαλεία, μηχανές, υλικά ή τεχνικό εξοπλισμό.'],['riasec','R','Με ελκύει η εργασία σε εργαστήριο, συνεργείο, πεδίο, φύση ή χώρο παραγωγής.'],['riasec','R','Προτιμώ να μαθαίνω κάνοντας πρακτική εφαρμογή παρά μόνο θεωρία.'],['riasec','R','Μου αρέσουν δραστηριότητες με κίνηση, χειροπιαστό αποτέλεσμα και τεχνικές λύσεις.'],['riasec','R','Θα με ενδιέφερε ρομποτική, αυτοματισμοί, γεωπονία, κατασκευές ή μηχανολογία.'],['riasec','R','Μου αρέσει να καταλαβαίνω πώς λειτουργούν συσκευές, οχήματα ή συστήματα.'],['riasec','R','Νιώθω ικανοποίηση όταν βλέπω κάτι πρακτικό να ολοκληρώνεται.'],['riasec','R','Δεν με ενοχλεί να λερωθώ ή να κουραστώ σωματικά όταν υπάρχει σαφής σκοπός.'],['riasec','R','Θα προτιμούσα εργασία με πραγματικά αντικείμενα και διαδικασίες, όχι μόνο οθόνη ή χαρτιά.'],
+  ['riasec','I','Μου αρέσει να ερευνώ γιατί συμβαίνει κάτι.'],['riasec','I','Απολαμβάνω μαθηματικά, φυσικές επιστήμες, τεχνολογία, ψυχολογία ή ανάλυση δεδομένων.'],['riasec','I','Μου αρέσει να λύνω σύνθετα προβλήματα βήμα προς βήμα.'],['riasec','I','Θέλω να βασίζω αποφάσεις σε στοιχεία και όχι σε φήμες.'],['riasec','I','Μου αρέσει να κάνω πειράματα, παρατηρήσεις ή έρευνα.'],['riasec','I','Με ενδιαφέρει η ιατρική, η βιολογία, η πληροφορική, η μηχανική ή οι κοινωνικές έρευνες.'],['riasec','I','Μου αρέσει να διαβάζω σε βάθος για ένα θέμα που με ενδιαφέρει.'],['riasec','I','Θα ήθελα δουλειά όπου χρειάζεται σκέψη, διάγνωση, ανάλυση ή σχεδιασμός λύσης.'],['riasec','I','Με ελκύει να ανακαλύπτω μοτίβα σε δεδομένα, συμπεριφορές ή φαινόμενα.'],['riasec','I','Προτιμώ να καταλάβω καλά ένα θέμα πριν εκφράσω άποψη.'],
+  ['riasec','A','Μου αρέσει να δημιουργώ ιστορίες, εικόνες, μουσική, βίντεο, σχέδια ή ιδέες.'],['riasec','A','Θέλω χώρο για φαντασία και προσωπικό ύφος στη δουλειά μου.'],['riasec','A','Μου αρέσει να παρουσιάζω ιδέες με όμορφο, πρωτότυπο ή συγκινητικό τρόπο.'],['riasec','A','Με ενδιαφέρει η τέχνη, το design, η επικοινωνία, η λογοτεχνία, το θέατρο ή τα media.'],['riasec','A','Απολαμβάνω εργασίες όπου δεν υπάρχει μόνο μία σωστή λύση.'],['riasec','A','Μου αρέσει να παρατηρώ λεπτομέρειες σε εικόνες, λέξεις, ήχους ή ατμόσφαιρα.'],['riasec','A','Θα ήθελα να φτιάχνω περιεχόμενο, προϊόντα ή εμπειρίες που επηρεάζουν συναισθήματα.'],['riasec','A','Με ελκύουν δημιουργικά projects, παρουσιάσεις, αφίσες, βίντεο ή εφαρμογές.'],['riasec','A','Συχνά σκέφτομαι διαφορετικούς τρόπους για να εκφράσω μία ιδέα.'],['riasec','A','Θα άντεχα αβεβαιότητα αν είχα ελευθερία δημιουργίας.'],
+  ['riasec','S','Μου αρέσει να βοηθώ άλλους να μάθουν, να βελτιωθούν ή να νιώσουν καλύτερα.'],['riasec','S','Οι φίλοι/συμμαθητές συχνά μου ζητούν συμβουλές ή υποστήριξη.'],['riasec','S','Με ενδιαφέρουν επαγγέλματα εκπαίδευσης, υγείας, ψυχολογίας, κοινωνικής προσφοράς ή συμβουλευτικής.'],['riasec','S','Ακούω με προσοχή και προσπαθώ να καταλάβω τη θέση του άλλου.'],['riasec','S','Θα ήθελα η δουλειά μου να έχει άμεση θετική επίδραση σε ανθρώπους.'],['riasec','S','Μου αρέσουν ομαδικές δραστηριότητες, εθελοντισμός ή ρόλοι φροντίδας.'],['riasec','S','Μπορώ να εξηγήσω κάτι δύσκολο με απλά λόγια.'],['riasec','S','Με ενδιαφέρει η δικαιοσύνη, η ένταξη και η υποστήριξη ευάλωτων ομάδων.'],['riasec','S','Παίρνω ενέργεια όταν συνεργάζομαι με ανθρώπους με κοινό σκοπό.'],['riasec','S','Θα προτιμούσα δουλειά με επικοινωνία παρά απομονωμένη εργασία.'],
+  ['riasec','E','Μου αρέσει να παίρνω πρωτοβουλίες και να οργανώνω δράσεις.'],['riasec','E','Με ελκύει να πείθω, να παρουσιάζω ιδέες και να διαπραγματεύομαι.'],['riasec','E','Θα ήθελα να δημιουργήσω κάποτε δική μου ομάδα, project ή επιχείρηση.'],['riasec','E','Μου αρέσει να βάζω στόχους και να κινητοποιώ ανθρώπους.'],['riasec','E','Με ενδιαφέρουν επιχειρήσεις, marketing, διοίκηση, πωλήσεις, πολιτική ή διοργάνωση εκδηλώσεων.'],['riasec','E','Δεν φοβάμαι να μιλήσω μπροστά σε άλλους όταν πιστεύω σε κάτι.'],['riasec','E','Μου αρέσει να παίρνω αποφάσεις ακόμη κι όταν υπάρχει αβεβαιότητα.'],['riasec','E','Με παρακινεί η επιρροή, η αναγνώριση, η επιτυχία ή η δημιουργία αξίας.'],['riasec','E','Θα ήθελα εργασία με ποικιλία, στόχους και επαφή με πολλούς ανθρώπους.'],['riasec','E','Βλέπω συχνά ανάγκες ή προβλήματα και σκέφτομαι λύσεις/ιδέες.'],
+  ['riasec','C','Μου αρέσει να οργανώνω πληροφορίες, αρχεία, λίστες ή διαδικασίες.'],['riasec','C','Προσέχω λεπτομέρειες και θέλω η δουλειά να είναι σωστή.'],['riasec','C','Με ελκύουν οικονομικά, λογιστική, διοίκηση, στατιστική, αρχεία ή συστήματα ποιότητας.'],['riasec','C','Προτιμώ σαφείς οδηγίες, στόχους και κριτήρια αξιολόγησης.'],['riasec','C','Μου αρέσει να χρησιμοποιώ υπολογιστικά φύλλα, πίνακες, φόρμες ή βάσεις δεδομένων.'],['riasec','C','Είμαι καλός/ή στο να τηρώ προθεσμίες και να ακολουθώ διαδικασίες.'],['riasec','C','Θα ήθελα δουλειά όπου η ακρίβεια και η αξιοπιστία έχουν μεγάλη σημασία.'],['riasec','C','Με ικανοποιεί να βάζω τάξη σε κάτι μπερδεμένο.'],['riasec','C','Μου ταιριάζει ένα σταθερό περιβάλλον με προβλέψιμο ρυθμό.'],['riasec','C','Μπορώ να δουλέψω προσεκτικά σε επαναλαμβανόμενη εργασία όταν έχει νόημα.'],
+  // Skills
+  ['skills','digital','Μαθαίνω σχετικά γρήγορα ψηφιακά εργαλεία, εφαρμογές ή προγράμματα.'],['skills','communication','Μπορώ να παρουσιάσω καθαρά μια ιδέα προφορικά ή γραπτά.'],['skills','analysis','Μπορώ να εντοπίζω αιτίες, μοτίβα και λύσεις σε προβλήματα.'],['skills','creativity','Μπορώ να παράγω πρωτότυπες ιδέες ή δημιουργικές λύσεις.'],['skills','teamwork','Συνεργάζομαι καλά σε ομάδα και σέβομαι διαφορετικές απόψεις.'],['skills','leadership','Μπορώ να συντονίσω ανθρώπους ή να πάρω ευθύνη σε ένα project.'],['skills','care','Έχω υπομονή και ενσυναίσθηση όταν κάποιος χρειάζεται βοήθεια.'],['skills','precision','Είμαι προσεκτικός/ή, οργανωμένος/η και αξιόπιστος/η στις λεπτομέρειες.'],['skills','hands','Έχω καλή πρακτική/τεχνική ικανότητα με υλικά, εργαλεία ή κατασκευές.'],['skills','learning','Όταν κάτι με ενδιαφέρει, επιμένω και βελτιώνομαι με feedback.'],
+  // Values
+  ['values','security','Για μένα είναι πολύ σημαντική η σταθερότητα και η επαγγελματική ασφάλεια.'],['values','income','Με ενδιαφέρει έντονα η οικονομική προοπτική και η δυνατότητα καλού εισοδήματος.'],['values','meaning','Θέλω η δουλειά μου να έχει κοινωνικό νόημα ή θετική επίδραση.'],['values','freedom','Θέλω ελευθερία, αυτονομία και δυνατότητα να αποφασίζω πώς δουλεύω.'],['values','creativityV','Θέλω η δουλειά μου να περιλαμβάνει δημιουργία και προσωπική έκφραση.'],['values','recognition','Με παρακινεί η αναγνώριση, η πρόοδος και η επίτευξη υψηλών στόχων.'],['values','learningV','Θέλω να μαθαίνω συνεχώς και να εξελίσσομαι.'],['values','balance','Θέλω ισορροπία ζωής-εργασίας και χρόνο για προσωπική ζωή.'],['values','justice','Με ενδιαφέρει η δικαιοσύνη, η ηθική και η προσφορά σε κοινότητα.'],['values','variety','Θέλω ποικιλία και αλλαγές, όχι κάθε μέρα το ίδιο.'],
+  // Environment
+  ['environment','team','Λειτουργώ καλύτερα όταν δουλεύω συχνά με άλλους ανθρώπους.'],['environment','solo','Λειτουργώ καλύτερα όταν έχω ήσυχο χρόνο για ατομική συγκέντρωση.'],['environment','pressure','Μπορώ να αποδώσω σε πίεση, προθεσμίες και γρήγορο ρυθμό.'],['environment','routine','Προτιμώ προβλέψιμο πρόγραμμα και σαφή ρουτίνα.'],['environment','outdoor','Θα μου άρεσε να εργάζομαι εκτός γραφείου ή με μετακινήσεις.'],['environment','office','Θα μου ταίριαζε οργανωμένο γραφείο/σταθμός εργασίας.'],['environment','peopleContact','Θέλω καθημερινή επαφή με πελάτες, μαθητές, ασθενείς, χρήστες ή κοινό.'],['environment','techEnv','Θέλω να χρησιμοποιώ τεχνολογία/δεδομένα/ψηφιακά εργαλεία στην εργασία μου.'],['environment','responsibility','Μπορώ να αναλάβω ευθύνη όταν οι αποφάσεις επηρεάζουν άλλους.'],['environment','mobility','Με ενδιαφέρει δυνατότητα εργασίας σε διαφορετικές πόλεις/χώρες ή εξ αποστάσεως.'],
+  // Study
+  ['study','longStudy','Είμαι διατεθειμένος/η να κάνω μακρόχρονες σπουδές αν ο στόχος με ενδιαφέρει.'],['study','vocational','Με ελκύει πρακτική/επαγγελματική κατάρτιση με άμεση εφαρμογή.'],['study','portfolio','Μου αρέσει η ιδέα να χτίζω portfolio με έργα, βίντεο, σχέδια, κώδικα ή παρουσιάσεις.'],['study','certifications','Θα έκανα πιστοποιήσεις/σεμινάρια/online courses για να αποκτήσω δεξιότητες.'],['study','researchStudy','Θα άντεχα αρκετή θεωρία, διάβασμα και έρευνα για να φτάσω σε εξειδίκευση.'],['study','apprentice','Θα μου ταίριαζε να μαθαίνω δίπλα σε επαγγελματία ή μέσα σε χώρο εργασίας.'],['study','languages','Είμαι πρόθυμος/η να επενδύσω σε ξένες γλώσσες για τις σπουδές/δουλειά.'],['study','mathSci','Δεν με τρομάζουν μαθηματικά, φυσικές επιστήμες ή τεχνικά μαθήματα όταν υπάρχει λόγος.'],
+];
+const reflectionPrompts = [
+  ['futureDay','Περιέγραψε μια ιδανική εργάσιμη ημέρα: πού είσαι, με ποιους μιλάς, τι πρόβλημα λύνεις;'],
+  ['energy','Τι σου δίνει ενέργεια όταν δουλεύεις ή μαθαίνεις;'],
+  ['drain','Τι σε κουράζει ή σε αποθαρρύνει;'],
+  ['nonNegotiables','Γράψε 2 μη διαπραγματεύσιμες συνθήκες εργασίας/σπουδών.'],
+  ['threeKeywords','Γράψε 3 λέξεις-κλειδιά που περιγράφουν το προφίλ σου.'],
+  ['proofs','Γράψε 2 αποδείξεις δεξιοτήτων από σχολείο, projects, εθελοντισμό, τέχνες ή αθλητισμό.'],
+  ['careersConsidering','Γράψε 1–3 επαγγέλματα που ήδη σκέφτεσαι, ακόμα κι αν δεν είσαι σίγουρος/η.'],
+  ['uncertainty','Τι σε προβληματίζει περισσότερο σχετικά με την επιλογή επαγγέλματος;']
+];
+const careers = [
+  {name:'Μηχανικός / Τεχνικός αυτοματισμών & ρομποτικής', codes:['R','I','C'], skills:['hands','analysis','digital','precision'], values:['learningV','security','income'], env:['techEnv','office'], study:['mathSci','vocational','certifications'], path:'ΕΠΑΛ/τεχνική εκπαίδευση, ΙΕΚ/ΣΑΕΚ, πολυτεχνείο/μηχανική, πιστοποιήσεις αυτοματισμών.', tests:'Φτιάξε ένα μικρό Arduino/robotics project ή παρακολούθησε εργαστήριο αυτοματισμών.'},
+  {name:'Προγραμματιστής / Developer εφαρμογών', codes:['I','C','A'], skills:['digital','analysis','precision','creativity'], values:['learningV','income','freedom'], env:['techEnv','solo','office'], study:['portfolio','certifications','mathSci'], path:'Πληροφορική ΑΕΙ/κολλέγιο, bootcamp, self-learning, portfolio σε GitHub.', tests:'Δημιούργησε μια μικρή ιστοσελίδα ή εφαρμογή και ανέβασέ την online.'},
+  {name:'Data analyst / Αναλυτής δεδομένων', codes:['I','C','E'], skills:['analysis','digital','precision','communication'], values:['learningV','income','security'], env:['techEnv','office','solo'], study:['mathSci','certifications','researchStudy'], path:'Σπουδές πληροφορικής/στατιστικής/οικονομικών, Excel/SQL/Python, projects ανάλυσης δεδομένων.', tests:'Ανάλυσε ένα μικρό dataset και παρουσίασε 3 συμπεράσματα.'},
+  {name:'Γιατρός / Επαγγέλματα υγείας', codes:['I','S','C'], skills:['analysis','care','communication','precision'], values:['meaning','security','learningV','justice'], env:['peopleContact','responsibility','pressure'], study:['longStudy','researchStudy','mathSci'], path:'Ιατρική ή σχολές υγείας, μακρόχρονες σπουδές, άδεια άσκησης, πρακτική.', tests:'Μίλησε με επαγγελματία υγείας για τυπική ημέρα, δυσκολίες και σπουδές.'},
+  {name:'Ψυχολόγος / Σύμβουλος / Κοινωνικός λειτουργός', codes:['S','I','A'], skills:['care','communication','analysis','teamwork'], values:['meaning','justice','learningV','balance'], env:['peopleContact','team','responsibility'], study:['longStudy','researchStudy','languages'], path:'Σπουδές ψυχολογίας/κοινωνικής εργασίας, εποπτεία, μεταπτυχιακές ειδικεύσεις.', tests:'Παρακολούθησε αξιόπιστη διάλεξη για ψυχολογία και κάνε informational interview.'},
+  {name:'Εκπαιδευτικός / STEM ή ανθρωπιστικών μαθημάτων', codes:['S','I','A'], skills:['communication','care','teamwork','learning'], values:['meaning','learningV','balance','justice'], env:['peopleContact','team','routine'], study:['longStudy','researchStudy','languages'], path:'Παιδαγωγικές/καθηγητικές σχολές, διδακτική πρακτική, συνεχή επιμόρφωση.', tests:'Ετοίμασε ένα μικρό μάθημα 10 λεπτών και δίδαξέ το σε συμμαθητή.'},
+  {name:'Γραφίστας / UX-UI Designer / Δημιουργός οπτικής επικοινωνίας', codes:['A','I','E'], skills:['creativity','digital','communication','analysis'], values:['creativityV','freedom','learningV','recognition'], env:['techEnv','solo','team'], study:['portfolio','certifications','vocational'], path:'Σχολές design, UX courses, portfolio με projects, εργαλεία Figma/Adobe/Canva.', tests:'Σχεδίασε οθόνες για μια εφαρμογή που λύνει πρόβλημα μαθητών.'},
+  {name:'Δημοσιογράφος / Content creator / Συγγραφέας', codes:['A','S','E'], skills:['communication','creativity','analysis','teamwork'], values:['creativityV','meaning','variety','recognition'], env:['peopleContact','pressure','mobility'], study:['portfolio','languages','certifications'], path:'Επικοινωνία/ΜΜΕ/φιλολογία, portfolio άρθρων/βίντεο/podcast, πρακτική σε media.', tests:'Πάρε μια συνέντευξη και γράψε/μοντάρισε ένα σύντομο ρεπορτάζ.'},
+  {name:'Marketing / Digital marketing / Social media strategist', codes:['E','A','C'], skills:['communication','creativity','digital','analysis'], values:['recognition','income','variety','freedom'], env:['team','pressure','techEnv'], study:['portfolio','certifications','languages'], path:'Marketing/διοίκηση/επικοινωνία, analytics, social media, portfolio καμπανιών.', tests:'Σχεδίασε μια καμπάνια για σχολική δράση με στόχο, κοινό και μήνυμα.'},
+  {name:'Επιχειρηματίας / Project manager', codes:['E','C','A'], skills:['leadership','communication','analysis','teamwork'], values:['freedom','recognition','income','variety'], env:['team','pressure','responsibility'], study:['certifications','portfolio','languages'], path:'Διοίκηση/οικονομικά/τεχνολογία ή οποιοδήποτε πεδίο με επιχειρηματική εφαρμογή.', tests:'Φτιάξε mini business model canvas για ιδέα που λύνει πραγματική ανάγκη.'},
+  {name:'Λογιστής / Οικονομικός αναλυτής / Διοικητικός υπάλληλος', codes:['C','E','I'], skills:['precision','analysis','digital','communication'], values:['security','income','learningV','balance'], env:['office','routine','techEnv'], study:['longStudy','certifications','mathSci'], path:'Οικονομικά/λογιστική/διοίκηση, Excel/ERP, πιστοποιήσεις, πρακτική.', tests:'Φτιάξε προϋπολογισμό για ένα project και παρουσίασε κόστη/έσοδα.'},
+  {name:'Νομικός / Δικηγόρος / Δημόσια πολιτική', codes:['E','S','I'], skills:['communication','analysis','precision','leadership'], values:['justice','recognition','meaning','income'], env:['peopleContact','pressure','office'], study:['longStudy','researchStudy','languages'], path:'Νομική, άσκηση, εξειδίκευση, ρητορική/έρευνα, πρακτική εμπειρία.', tests:'Παρακολούθησε μια δημόσια συζήτηση/δικαστική διαδικασία όπου επιτρέπεται και γράψε παρατηρήσεις.'},
+  {name:'Αρχιτέκτονας / Πολιτικός μηχανικός', codes:['A','R','I'], skills:['creativity','analysis','hands','precision'], values:['creativityV','recognition','learningV','security'], env:['office','outdoor','team'], study:['longStudy','mathSci','portfolio'], path:'Αρχιτεκτονική/πολιτικοί μηχανικοί, σχέδιο, λογισμικά CAD/BIM, portfolio.', tests:'Σχεδίασε μια μικρή βελτίωση χώρου στο σχολείο με σκίτσο και κριτήρια.'},
+  {name:'Περιβαλλοντολόγος / Γεωπόνος / Green jobs', codes:['I','R','S'], skills:['analysis','hands','care','communication'], values:['meaning','justice','learningV','balance'], env:['outdoor','techEnv','team'], study:['longStudy','mathSci','vocational'], path:'Περιβαλλοντικές επιστήμες, γεωπονία, βιολογία, GIS, πράσινη τεχνολογία.', tests:'Κάνε μικρή έρευνα για περιβαλλοντικό πρόβλημα της περιοχής και πρότεινε λύση.'},
+  {name:'Τεχνικός υγείας / Εργαστηριακός / Φυσικοθεραπευτής', codes:['S','R','I'], skills:['care','hands','precision','communication'], values:['meaning','security','learningV'], env:['peopleContact','responsibility','routine'], study:['vocational','longStudy','certifications'], path:'Σχολές υγείας/φυσικοθεραπεία/εργαστηριακά, πρακτική, άδεια όπου απαιτείται.', tests:'Μίλησε με φυσικοθεραπευτή ή εργαστηριακό για δεξιότητες και απαιτήσεις.'},
+  {name:'Τουρισμός / Φιλοξενία / Event management', codes:['S','E','C'], skills:['communication','teamwork','leadership','precision'], values:['variety','income','recognition','balance'], env:['peopleContact','pressure','mobility'], study:['vocational','languages','certifications'], path:'Τουριστικές σχολές, γλώσσες, πρακτική, οργάνωση εκδηλώσεων, customer service.', tests:'Σχεδίασε πρόγραμμα ξενάγησης ή μικρής εκδήλωσης με κοινό και προϋπολογισμό.'},
+  {name:'Logistics / Supply chain / Διαχείριση αποθήκης', codes:['C','R','E'], skills:['precision','analysis','digital','teamwork'], values:['security','income','learningV'], env:['routine','office','outdoor'], study:['vocational','certifications','mathSci'], path:'Διοίκηση logistics, ERP/WMS, πρακτική σε αποθήκη/μεταφορές, πιστοποιήσεις.', tests:'Χαρτογράφησε πώς φτάνει ένα προϊόν από προμηθευτή σε πελάτη.'},
+  {name:'Game designer / Δημιουργός διαδραστικών εμπειριών', codes:['A','I','R'], skills:['creativity','digital','analysis','teamwork'], values:['creativityV','variety','learningV','recognition'], env:['techEnv','team','pressure'], study:['portfolio','certifications','mathSci'], path:'Game design, προγραμματισμός, animation, storytelling, portfolio με prototypes.', tests:'Φτιάξε ένα απλό παιχνίδι/σενάριο/level με κανόνες και feedback παικτών.'},
+  {name:'HR / Σύμβουλος ανθρώπινου δυναμικού', codes:['S','E','C'], skills:['communication','care','analysis','precision'], values:['meaning','recognition','balance','justice'], env:['peopleContact','office','team'], study:['longStudy','certifications','languages'], path:'Ψυχολογία/διοίκηση/HR, επιλογή προσωπικού, συνεντεύξεις, εργασιακές σχέσεις.', tests:'Σχεδίασε ερωτήσεις συνέντευξης και κριτήρια επιλογής για μια σχολική ομάδα.'}
+];
+const weightsByCareer = { codes:7, skills:3, values:2.3, env:1.8, study:1.5 };
+function byId(id){return document.getElementById(id)}
+function init(){ renderTabs(); renderQuestions(); loadAnswers(true); updateProgress(); }
+function renderTabs(){ byId('tabs').innerHTML=groups.map((g,i)=>`<button class="tab ${i===0?'active':''}" onclick="showQGroup('${g.id}',this)">${g.title}</button>`).join(''); }
+function showQGroup(id,btn){ document.querySelectorAll('.qgroup').forEach(x=>x.classList.add('hidden')); byId('qg_'+id).classList.remove('hidden'); document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active')); btn.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'}); }
+function renderQuestions(){
+  let html='';
+  groups.forEach((g,gi)=>{
+    html += `<div class="panel qgroup ${gi?'hidden':''}" id="qg_${g.id}"><h2>${g.title}</h2><p class="muted">${g.intro}</p>`;
+    if(g.id !== 'reflection'){
+      const qs = questions.filter(q=>q[0]===g.id);
+      qs.forEach((q,i)=>{ const name = `q_${questions.indexOf(q)}`; html += `<div class="question"><div class="qhead"><div class="qnum">${i+1}</div><div style="flex:1"><strong>${q[2]}</strong></div></div><div class="scale">${[1,2,3,4,5].map(v=>`<label><input type="radio" name="${name}" value="${v}" onchange="updateProgress()"><span>${v}</span><br><small>${['Καθόλου','Λίγο','Μέτρια','Πολύ','Πάρα πολύ'][v-1]}</small></label>`).join('')}</div></div>`; });
+    } else {
+      reflectionPrompts.forEach((p,i)=>{html += `<div class="question"><div class="qhead"><div class="qnum">${i+1}</div><div style="flex:1"><strong>${p[1]}</strong><textarea id="ref_${p[0]}" rows="3" class="card" style="width:100%;margin-top:10px" oninput="updateProgress()"></textarea></div></div></div>`})
+    }
+    html += `</div>`;
+  });
+  byId('questionSections').innerHTML=html;
+}
+function goSection(id){ document.querySelectorAll('.section').forEach(s=>s.classList.remove('active')); byId(id).classList.add('active'); window.scrollTo({top:0,behavior:'smooth'}); updateProgress(); }
+function collectAnswers(){
+  const ans={profile:{name:byId('studentName').value, age:byId('studentAge').value, cls:byId('studentClass').value, fav:byId('favSubjects').value}, ratings:{}, refs:{}};
+  questions.forEach((q,i)=>{ const el=document.querySelector(`input[name="q_${i}"]:checked`); if(el) ans.ratings[i]=Number(el.value); });
+  reflectionPrompts.forEach(p=> ans.refs[p[0]]=byId('ref_'+p[0])?.value||'');
+  return ans;
+}
+function applyAnswers(ans){ if(!ans)return; if(ans.profile){byId('studentName').value=ans.profile.name||'';byId('studentAge').value=ans.profile.age||'';byId('studentClass').value=ans.profile.cls||'';byId('favSubjects').value=ans.profile.fav||'';} Object.entries(ans.ratings||{}).forEach(([i,v])=>{let el=document.querySelector(`input[name="q_${i}"][value="${v}"]`); if(el)el.checked=true;}); Object.entries(ans.refs||{}).forEach(([k,v])=>{let el=byId('ref_'+k); if(el)el.value=v;}); updateProgress(); }
+function saveAnswers(){ localStorage.setItem('careerCompassAnswers', JSON.stringify(collectAnswers())); alert('Οι απαντήσεις αποθηκεύτηκαν σε αυτόν τον browser.'); }
+function loadAnswers(silent=false){ const raw=localStorage.getItem('careerCompassAnswers'); if(raw){ applyAnswers(JSON.parse(raw)); if(!silent) alert('Οι αποθηκευμένες απαντήσεις φορτώθηκαν.'); } else if(!silent) alert('Δεν βρέθηκαν αποθηκευμένες απαντήσεις.'); }
+function resetAll(){ if(confirm('Να διαγραφούν όλες οι απαντήσεις;')){ localStorage.removeItem('careerCompassAnswers'); location.reload(); } }
+function updateProgress(){ const total=questions.length+reflectionPrompts.length; const ans=collectAnswers(); const done=Object.keys(ans.ratings).length + Object.values(ans.refs).filter(v=>v.trim().length>4).length; const pct=Math.round(done/total*100); byId('progressBar').style.width=pct+'%'; byId('progressText').textContent=pct+'%'; }
+function avg(vals){return vals.length?vals.reduce((a,b)=>a+b,0)/vals.length:0}
+function computeScores(ans){
+  const cats={R:[],I:[],A:[],S:[],E:[],C:[]}, skills={}, values={}, env={}, study={};
+  questions.forEach((q,i)=>{ const val=ans.ratings[i]||0; if(!val)return; if(q[0]==='riasec') cats[q[1]].push(val); else if(q[0]==='skills') skills[q[1]]=val; else if(q[0]==='values') values[q[1]]=val; else if(q[0]==='environment') env[q[1]]=val; else if(q[0]==='study') study[q[1]]=val; });
+  const riasec={}; Object.keys(cats).forEach(k=>riasec[k]=avg(cats[k]));
+  return {riasec, skills, values, env, study};
+}
+function careerScore(c, s){
+  let total=0, max=0, reasons=[];
+  c.codes.forEach((code,idx)=>{let w=weightsByCareer.codes*(3-idx)/3; total+=(s.riasec[code]||0)*w; max+=5*w;});
+  c.skills.forEach(k=>{total+=(s.skills[k]||0)*weightsByCareer.skills; max+=5*weightsByCareer.skills;});
+  c.values.forEach(k=>{total+=(s.values[k]||0)*weightsByCareer.values; max+=5*weightsByCareer.values;});
+  c.env.forEach(k=>{total+=(s.env[k]||0)*weightsByCareer.env; max+=5*weightsByCareer.env;});
+  c.study.forEach(k=>{total+=(s.study[k]||0)*weightsByCareer.study; max+=5*weightsByCareer.study;});
+  c.codes.slice(0,2).forEach(code=>reasons.push(RIASEC[code].name.split('/')[1]?.trim()||RIASEC[code].name));
+  return {career:c, pct:Math.round(total/max*100), reasons};
+}
+function topCodes(riasec){return Object.entries(riasec).sort((a,b)=>b[1]-a[1]).slice(0,3)}
+function calculateResults(){
+  const ans=collectAnswers(); const answered=Object.keys(ans.ratings).length;
+  if(answered < Math.round(questions.length*.75) && !confirm('Έχεις απαντήσει λιγότερο από το 75% των ερωτήσεων. Το αποτέλεσμα θα είναι λιγότερο αξιόπιστο. Συνέχεια;')) return;
+  const s=computeScores(ans); const ranked=careers.map(c=>careerScore(c,s)).sort((a,b)=>b.pct-a.pct);
+  renderResults(ans,s,ranked); goSection('results'); localStorage.setItem('careerCompassLastResult', JSON.stringify({ans,s,ranked:ranked.slice(0,8)}));
+}
+function renderResults(ans,s,ranked){
+  const name=ans.profile.name||'μαθητή/μαθήτρια'; byId('resultTitle').textContent=`Αποτελέσματα για ${name}`; byId('resultSubtitle').textContent=`Το προφίλ βασίζεται σε ${Object.keys(ans.ratings).length}/${questions.length} απαντήσεις κλίμακας και στις γραπτές σου σημειώσεις.`;
+  drawRadar(s.riasec);
+  const tops=topCodes(s.riasec); const code=tops.map(x=>x[0]).join('');
+  byId('summaryBox').innerHTML=`<h3>Κύριος κωδικός RIASEC: ${code}</h3><p>${tops.map(([k,v])=>`<span class="pill">${k}: ${RIASEC[k].name} (${v.toFixed(1)}/5)</span>`).join('')}</p><p class="muted">${tops.map(([k])=>RIASEC[k].desc).join(' ')}</p><details open><summary>Τι δείχνει αυτό;</summary><p>Οι υψηλότεροι τύποι δείχνουν περιβάλλοντα και δραστηριότητες που πιθανόν σου δίνουν ενέργεια. Δεν αποκλείουν άλλες επιλογές· απλώς δείχνουν από πού αξίζει να ξεκινήσεις την έρευνα.</p></details>`;
+  byId('careerResults').innerHTML=ranked.slice(0,8).map((r,i)=>careerCard(r,i,s)).join('');
+  renderSelfMap(ans,s,tops,ranked); renderMatrix(ranked,s); renderActionPlan(ranked,ans); renderInterviewQs(ranked[0].career);
+}
+function careerCard(r,i,s){ const c=r.career; const swot = makeSWOT(c,s); return `<div class="career"><h3>${i+1}. ${c.name}</h3><div class="scorebar"><span style="width:${r.pct}%"></span></div><p><strong>Βαθμός προσωρινού fit:</strong> ${r.pct}%</p><p>${c.codes.map(x=>`<span class="pill">${x} ${RIASEC[x].name.split('/')[1]?.trim()||''}</span>`).join('')}</p><p><strong>Γιατί προτείνεται:</strong> ταιριάζει με ${r.reasons.join(', ')} και με αρκετές από τις δεξιότητες/αξίες/συνθήκες που δήλωσες.</p><p><strong>Πιθανές διαδρομές:</strong> ${c.path}</p><p><strong>Μικρό πείραμα 1–2 εβδομάδων:</strong> ${c.tests}</p><details><summary>SWOT για αυτή την επιλογή</summary><table class="table"><tr><th>Strengths</th><td>${swot.S}</td></tr><tr><th>Weaknesses / Gaps</th><td>${swot.W}</td></tr><tr><th>Opportunities</th><td>${swot.O}</td></tr><tr><th>Threats / Ρίσκα</th><td>${swot.T}</td></tr></table></details></div>`; }
+function makeSWOT(c,s){
+  const strongSkills=c.skills.filter(k=>(s.skills[k]||0)>=4).slice(0,3); const weakSkills=c.skills.filter(k=>(s.skills[k]||0)<=2).slice(0,3);
+  const strongVals=c.values.filter(k=>(s.values[k]||0)>=4).slice(0,2); const studyGaps=c.study.filter(k=>(s.study[k]||0)<=2).slice(0,2);
+  return {S: strongSkills.length?`Υψηλές σχετικές δεξιότητες: ${strongSkills.join(', ')}.`:'Χρειάζεται να βρεις συγκεκριμένες αποδείξεις δεξιοτήτων.', W:[...weakSkills,...studyGaps].length?`Πιθανά κενά προς βελτίωση/έρευνα: ${[...weakSkills,...studyGaps].join(', ')}.`:'Δεν φαίνεται μεγάλο κενό από τις απαντήσεις, αλλά χρειάζεται πραγματική δοκιμή.', O: strongVals.length?`Συνδέεται με αξίες που δήλωσες σημαντικές: ${strongVals.join(', ')}. Μπορεί να χτιστεί portfolio/συνέντευξη/μικρό project.`:'Μπορείς να ερευνήσεις σπουδές, επαγγελματίες και μικρό project για περισσότερα στοιχεία.', T:'Πρόσεξε να μην αποφασίσεις μόνο από τίτλο, κύρος ή social media. Έλεγξε συνθήκες, κόστος σπουδών, πρόσβαση, ζήτηση και καθημερινότητα.'};
+}
+function renderSelfMap(ans,s,tops,ranked){ byId('selfMap').innerHTML=`<div class="grid cols2"><div class="card"><h3>IKIGAI / 4 κύκλοι</h3><table class="table"><tr><th>Τι αγαπώ</th><td>${ans.refs.energy||'Συμπλήρωσε τι σου δίνει ενέργεια.'}</td></tr><tr><th>Τι μπορώ να μάθω/κάνω καλά</th><td>${Object.entries(s.skills).sort((a,b)=>b[1]-a[1]).slice(0,5).map(x=>x[0]).join(', ')}</td></tr><tr><th>Τι χρειάζεται ο κόσμος</th><td>Επίλεξε κατευθύνσεις με πραγματική ανάγκη: υγεία, εκπαίδευση, τεχνολογία, πράσινη μετάβαση, φροντίδα, επιχειρηματικές λύσεις, αξιόπιστη οργάνωση.</td></tr><tr><th>Τι μπορεί να πληρωθεί</th><td>Έλεγξε διαδρομές σπουδών, δεξιότητες, portfolio και πραγματικές αγγελίες πριν αποφασίσεις.</td></tr></table></div><div class="card"><h3>3 λέξεις-κλειδιά & μη διαπραγματεύσιμα</h3><p><strong>Λέξεις:</strong> ${ans.refs.threeKeywords||tops.map(x=>RIASEC[x[0]].name.split('/')[1]?.trim()).join(', ')}</p><p><strong>Μη διαπραγματεύσιμα:</strong> ${ans.refs.nonNegotiables||'Δεν έχουν συμπληρωθεί.'}</p><p><strong>Πιθανή κατεύθυνση τώρα:</strong> ${ranked[0].career.name}, ${ranked[1].career.name}, ${ranked[2].career.name}</p><p><strong>Αβεβαιότητα προς έρευνα:</strong> ${ans.refs.uncertainty||'Σημείωσε τι λείπει ως πληροφορία.'}</p></div></div>`; }
+function renderMatrix(ranked,s){ const opts=ranked.slice(0,3).map(x=>x.career.name); const criteria=['Ενδιαφέρον','Δεξιότητες','Αξίες/νόημα','Σπουδές/πρόσβαση','Συνθήκες εργασίας','Προοπτικές/ζήτηση']; byId('matrixBox').innerHTML=`<table class="table" id="dm"><tr><th>Κριτήριο</th><th>Βάρος 1–3</th>${opts.map(o=>`<th>${o}</th>`).join('')}</tr>${criteria.map((cr,i)=>`<tr><td>${cr}</td><td><input type="number" min="1" max="3" value="${i<3?3:2}" style="width:60px" oninput="calcMatrix()"></td>${opts.map((o,j)=>`<td><input type="number" min="1" max="5" value="${Math.max(1,Math.min(5,Math.round(ranked[j].pct/20)))}" style="width:60px" oninput="calcMatrix()"></td>`).join('')}</tr>`).join('')}<tr><th>Σύνολο</th><th></th>${opts.map((o,j)=>`<th id="mt${j}">0</th>`).join('')}</tr></table><p class="small muted">Βάλε ? στο μυαλό σου όπου δεν έχεις στοιχεία. Εκεί χρειάζεται έρευνα, συνέντευξη ή μικρό πείραμα.</p>`; calcMatrix(); }
+function calcMatrix(){ const table=byId('dm'); if(!table)return; const totals=[0,0,0]; [...table.rows].slice(1,-1).forEach(row=>{ const inputs=row.querySelectorAll('input'); const w=Number(inputs[0].value)||0; for(let j=0;j<3;j++) totals[j]+=w*(Number(inputs[j+1].value)||0); }); totals.forEach((t,j)=>byId('mt'+j).textContent=t); }
+function renderActionPlan(ranked,ans){ const top=ranked[0].career; byId('actionPlan').innerHTML=`<div class="grid cols2"><div class="card"><h3>SMART στόχος</h3><p>Μέχρι την επόμενη εβδομάδα θα συγκεντρώσω 3 αξιόπιστες πληροφορίες για <strong>${top.name}</strong>: σπουδές, καθημερινή εργασία και βασικές δεξιότητες.</p></div><div class="card"><h3>Μικρό πείραμα</h3><p>${top.tests}</p></div><div class="card"><h3>Συζήτηση</h3><p>Θα μιλήσω με 1 καθηγητή/σύμβουλο και 1 επαγγελματία ή φοιτητή του χώρου.</p></div><div class="card"><h3>Portfolio/CV</h3><p>Θα δημιουργήσω μία απόδειξη δεξιότητας: μικρό project, παρουσίαση, άρθρο, σχέδιο, κώδικα, εθελοντική δράση ή βεβαίωση συμμετοχής.</p></div></div><details open><summary>Review μετά από 4 εβδομάδες</summary><ul><li>Τι έμαθα που δεν ήξερα;</li><li>Τι με ενθουσίασε και τι με κούρασε;</li><li>Τι στοιχεία έχω πλέον για να αλλάξω τη decision matrix;</li><li>Ποια είναι η επόμενη μικρή δοκιμή;</li></ul></details>`; }
+function renderInterviewQs(c){ const qs=['Πώς είναι μια συνηθισμένη εργάσιμη ημέρα σε αυτό το επάγγελμα;','Ποιο είναι το πιο δύσκολο κομμάτι που δεν φαίνεται απ’ έξω;','Ποιες δεξιότητες ξεχωρίζουν έναν καλό επαγγελματία;','Ποιες σπουδές/πιστοποιήσεις/εμπειρίες είναι πραγματικά χρήσιμες;','Τι θα συμβουλεύατε έναν μαθητή 14–16 ετών να δοκιμάσει πρώτα;','Ποιες αλλαγές φέρνει η τεχνολογία ή η αγορά εργασίας στον κλάδο;','Υπάρχουν στερεότυπα για το επάγγελμα που δεν ισχύουν;','Ποιο μικρό project θα μπορούσε να βάλει ένας μαθητής σε portfolio;']; byId('interviewQs').innerHTML=qs.map(q=>`<li>${q}</li>`).join(''); }
+function drawRadar(riasec){ const canvas=byId('riasecChart'), ctx=canvas.getContext('2d'), W=canvas.width,H=canvas.height,cx=W/2,cy=H/2+10,R=125; ctx.clearRect(0,0,W,H); const keys=['R','I','A','S','E','C']; ctx.font='14px Arial'; ctx.textAlign='center'; ctx.textBaseline='middle'; for(let ring=1;ring<=5;ring++){ctx.beginPath(); keys.forEach((k,i)=>{const a=-Math.PI/2+i*2*Math.PI/6; const r=R*ring/5; const x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r; i?ctx.lineTo(x,y):ctx.moveTo(x,y);}); ctx.closePath(); ctx.strokeStyle='#dbe4f0'; ctx.stroke();} keys.forEach((k,i)=>{const a=-Math.PI/2+i*2*Math.PI/6; ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.cos(a)*R,cy+Math.sin(a)*R);ctx.strokeStyle='#e2e8f0';ctx.stroke(); ctx.fillStyle='#172033';ctx.font='bold 13px Arial';ctx.fillText(k+' '+RIASEC[k].name.split('/')[1].trim().split('-')[0],cx+Math.cos(a)*(R+58),cy+Math.sin(a)*(R+36));}); ctx.beginPath(); keys.forEach((k,i)=>{const a=-Math.PI/2+i*2*Math.PI/6; const r=R*(riasec[k]||0)/5; const x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r; i?ctx.lineTo(x,y):ctx.moveTo(x,y);}); ctx.closePath(); ctx.fillStyle='rgba(65,86,217,.22)';ctx.fill();ctx.strokeStyle='#4156d9';ctx.lineWidth=3;ctx.stroke(); ctx.lineWidth=1; ctx.fillStyle='#64748b';ctx.font='12px Arial';ctx.fillText('RIASEC προφίλ ενδιαφερόντων',cx,22); }
+function downloadReport(){ const last=localStorage.getItem('careerCompassLastResult'); if(!last){alert('Υπολόγισε πρώτα αποτελέσματα.');return;} const data=JSON.parse(last); const text=`Career Compass - Σύντομη Αναφορά\n\nΜαθητής/τρια: ${data.ans.profile.name||''}\nΤάξη: ${data.ans.profile.cls||''}\nΑγαπημένα μαθήματα: ${data.ans.profile.fav||''}\n\nTop RIASEC: ${topCodes(data.s.riasec).map(x=>x[0]+': '+x[1].toFixed(1)).join(', ')}\n\nΠροτεινόμενες κατευθύνσεις:\n${data.ranked.slice(0,5).map((r,i)=>`${i+1}. ${r.career.name} - fit ${r.pct}%\nΔιαδρομές: ${r.career.path}\nΠείραμα: ${r.career.tests}`).join('\n\n')}\n\nΣημειώσεις μαθητή:\nΙδανική ημέρα: ${data.ans.refs.futureDay||''}\nΕνέργεια: ${data.ans.refs.energy||''}\nΚούραση: ${data.ans.refs.drain||''}\nΜη διαπραγματεύσιμα: ${data.ans.refs.nonNegotiables||''}\n`; const blob=new Blob([text],{type:'text/plain;charset=utf-8'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='career-compass-report.txt'; a.click(); URL.revokeObjectURL(a.href); }
+init();
+</script>
+</body>
+</html>
